@@ -1,10 +1,10 @@
 cask "agent-monitor" do
-  version "1.2.1"
-  sha256 "bb447afc6f3f6b7c0071ebc5b9dfd14342f5a219c141c65c19e51e4d21d7ca50"
+  version "1.3.0"
+  sha256 "0b5b679cedfd8855f8c2ab6f035833b51773ee1942b98cefd0a91d41179f5cb1"
 
   url "https://github.com/paveler/agent-monitor/releases/download/v#{version}/AgentMonitor-#{version}.dmg"
   name "Agent Monitor"
-  desc "Desktop widgets for Claude Code and Codex usage limits and waiting agents"
+  desc "Desktop widgets for Claude Code, Codex, Kimi and Grok usage limits and waiting agents"
   homepage "https://github.com/paveler/agent-monitor"
 
   livecheck do
