@@ -1,6 +1,6 @@
 cask "agent-monitor" do
-  version "1.3.0"
-  sha256 "0b5b679cedfd8855f8c2ab6f035833b51773ee1942b98cefd0a91d41179f5cb1"
+  version "1.3.1"
+  sha256 "5793b5a51563c9e9267cd0732f13c1b610b483d57f6517ec15d3f992fe9a408c"
 
   url "https://github.com/paveler/agent-monitor/releases/download/v#{version}/AgentMonitor-#{version}.dmg"
   name "Agent Monitor"
